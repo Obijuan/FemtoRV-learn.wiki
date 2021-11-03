@@ -86,3 +86,21 @@ Hello world !!
  Let me introduce myself, I am FemtoRV32, one of the smallest RISC-V cores
 ```
 
+Estoy muy impresionado!!! Madre mía... Bruno Levy es un crack! Y documenta todo MUY BIEN!!!
+
+En el directorio `learn-fpga/FemtoRV/FIRMWARE/ASM_EXAMPLES/` hay ejemplos en ensamblador. Voy a probar un par de ellos:
+
+```
+obijuan@Hoth:~/Develop/learn-fpga/FemtoRV/FIRMWARE/ASM_EXAMPLES$ make blinker_loop.prog
+```
+
+Muestra una secuencia en los LEDs de la Icestick
+
+Y este ejemplo es muy impresionante: El conjunto de Mandelbrot!!!
+
+```
+obijuan@Hoth:~/Develop/learn-fpga/FemtoRV/FIRMWARE/ASM_EXAMPLES$ make mandelbrot_terminal.prog
+```
+
+![](https://github.com/Obijuan/FemtoRV-learn/raw/main/wiki/Log/2021-11-03-mandelbrot.png)
+
