@@ -55,5 +55,16 @@ Este es el archivo de configuración: `learn-fpga/FemtoRV/RTL/CONFIGS/icestick_c
 /********************************************************************************************************************/
 
 `define NRV_CONFIGURED
+```
+
+
+Ahora compilo: 
 
 ```
+obijuan@Hoth:~/Develop/learn-fpga/FemtoRV$ make ICESTICK
+```
+
+Es genial, porque se ha descargado y compilado las herramientas para el RISCV! (gcc y cia)
+
+Se ha generado el fichero `femtosoc.bin` con el bitstream. Conecto la icestick y repito el make
+
