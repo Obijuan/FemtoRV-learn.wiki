@@ -104,3 +104,6 @@ obijuan@Hoth:~/Develop/learn-fpga/FemtoRV/FIRMWARE/ASM_EXAMPLES$ make mandelbrot
 
 ![](https://github.com/Obijuan/FemtoRV-learn/raw/main/wiki/Log/2021-11-03-mandelbrot.png)
 
+El siguiente paso es sintetizar utilizando APIO para ver si con la toolchain (antigua) de apio se sintetiza correctamente...
+
+
