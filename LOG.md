@@ -66,5 +66,23 @@ obijuan@Hoth:~/Develop/learn-fpga/FemtoRV$ make ICESTICK
 
 Es genial, porque se ha descargado y compilado las herramientas para el RISCV! (gcc y cia)
 
-Se ha generado el fichero `femtosoc.bin` con el bitstream. Conecto la icestick y repito el make
+Se ha generado el fichero `femtosoc.bin` con el bitstream. Conecto la icestick y repito el make. Se carga el bitstream correctamente.
+
+No ocurre nada porque todavía no hay programa cargado. Voy a probar este ejemplo: un Hola mundo:
+
+```
+cd FIRMWARE/EXAMPLES
+make hello.prog
+```
+y abro el **gtkterm** a 115200 baudios:
+
+![](https://github.com/Obijuan/FemtoRV-learn)
+
+Aparece el mensaje: 
+
+```
+Freq: 50 MHz
+Hello world !!
+ Let me introduce myself, I am FemtoRV32, one of the smallest RISC-V cores
+```
 
