@@ -108,5 +108,5 @@ obijuan@Hoth:~/Develop/learn-fpga/FemtoRV/FIRMWARE/ASM_EXAMPLES$ make mandelbrot
 
 El siguiente paso es sintetizar utilizando APIO para ver si con la toolchain (antigua) de apio se sintetiza correctamente...
 
-
+OK. Ya tengo una versión lista que funciona en APIO, subida al repo. No se puede meter en icestudio todavía porque en el fichero femtosoc hay varios módulos, que hay que separar en ficheros separados
 
