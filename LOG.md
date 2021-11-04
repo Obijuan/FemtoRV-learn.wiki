@@ -110,3 +110,55 @@ El siguiente paso es sintetizar utilizando APIO para ver si con la toolchain (an
 
 OK. Ya tengo una versión lista que funciona en APIO, subida al repo. No se puede meter en icestudio todavía porque en el fichero femtosoc hay varios módulos, que hay que separar en ficheros separados
 
+LIsto! Separado en módulos y listo para pasarse a Icestudio!
+
+```bash
+obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$ ls
+apio.ini  femtoPLL.v       femtosoc.v    LEDDriver.v       uart.v
+buart.v   femtoRV_quark.v  icestick.pcf  MappedSPIFlash.v
+obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$
+```
+Esto es lo que sale al cargar con apio:
+
+```
+obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$ apio upload
+(DEBUG) Profile path: /home/obijuan/.apio/profile.json
+(DEBUG) Home_dir: /home/obijuan/.apio
+(DEBUG) Profile path: /home/obijuan/.apio/profile.json
+(DEBUG) Home_dir: /home/obijuan/.apio
+(DEBUG) Run Command: lsusb
+(DEBUG) System_base_dir: /home/obijuan/.apio/packages/tools-oss-cad-suite
+(DEBUG) System bin dir: /home/obijuan/.apio/packages/tools-oss-cad-suite/bin
+(DEBUG) Executable file: /home/obijuan/.apio/packages/tools-oss-cad-suite/bin/lsusb
+(DEBUG) Profile path: /home/obijuan/.apio/profile.json
+(DEBUG) Home_dir: /home/obijuan/.apio
+(DEBUG) Run Command: lsftdi
+(DEBUG) System_base_dir: /home/obijuan/.apio/packages/tools-oss-cad-suite
+(DEBUG) System bin dir: /home/obijuan/.apio/packages/tools-oss-cad-suite/bin
+(DEBUG) Executable file: /home/obijuan/.apio/packages/tools-oss-cad-suite/bin/lsftdi
+[Thu Nov  4 00:59:40 2021] Processing icestick
+--------------------------------------------------------------------------------
+yosys -p "synth_ice40 -json hardware.json" -q LEDDriver.v MappedSPIFlash.v buart.v femtoPLL.v femtoRV_quark.v femtosoc.v uart.v
+Warning: Yosys has only limited support for tri-state logic at the moment. (MappedSPIFlash.v:33)
+nextpnr-ice40 --hx1k --package tq144 --json hardware.json --asc hardware.asc --pcf icestick.pcf -q
+icepack hardware.asc hardware.bin
+iceprog -d i:0x0403:0x6010:0 hardware.bin
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x12 0x67 0x21 0x20 0x00 0x78 0x00 0x21 0x04 0x11 0x11 0xC5 0xFD
+file size: 32220
+erase 64kB sector at 0x000000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+========================= [SUCCESS] Took 10.24 seconds =========================
+obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$
+```
+
+### Pruebas con Icestudio
+
+
