@@ -161,4 +161,7 @@ obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$
 
 ### Pruebas con Icestudio
 
+Ya tengo el core del FemtoRV funcionando en la Alhambra II, pero sólo con un mini-periférico de los LEDs (y el código está en veriglo en el interior). Pero estoy ejecutando programas y va muy bien. La síntesis es rápida
+
+
 
