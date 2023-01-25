@@ -167,6 +167,6 @@ Ya tengo el core del FemtoRV funcionando en la Alhambra II, pero sólo con un mi
 
 El RV32I de Bruno Levy lo tengo ya en icestudio, y lo he usado en la [asignatura de mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
 
-
+![](https://github.com/Obijuan/FemtoRV-learn/raw/main/wiki/Log/2023-01-25-step-00.png)  
 
 
