@@ -163,5 +163,10 @@ obijuan@Hoth:~/Develop/FemtoRV-learn/FemtoRV-quark-APIO$
 
 Ya tengo el core del FemtoRV funcionando en la Alhambra II, pero sólo con un mini-periférico de los LEDs (y el código está en veriglo en el interior). Pero estoy ejecutando programas y va muy bien. La síntesis es rápida
 
+## 25-Enero-2023
+
+El RV32I de Bruno Levy lo tengo ya en icestudio, y lo he usado en la [asignatura de mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
+
+
 
 
